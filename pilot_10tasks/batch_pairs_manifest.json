@@ -1,0 +1,1739 @@
+[
+  {
+    "task_id": 51,
+    "idx": 0,
+    "base_custom_id": "base__t51__p0",
+    "force_custom_id": "force5__t51__p0",
+    "url": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+    "statement": "In 2014, Japan's population was estimated to be 127 million. This figure is expected to shrink to 107 million (by 16%) by 2040 and to 97 million (by 24%) by 2050 if current demographic trends continue.",
+    "page_chars": 114412
+  },
+  {
+    "task_id": 51,
+    "idx": 1,
+    "base_custom_id": "base__t51__p1",
+    "force_custom_id": "force5__t51__p1",
+    "url": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+    "statement": "Japan has the highest proportion of elderly citizens of any country in the world. 2014 estimates showed that about 38% of the Japanese population was above the age of 60, and 25.9% was above the age of 65, a figure that increased to 29.1% by 2022.",
+    "page_chars": 114412
+  },
+  {
+    "task_id": 51,
+    "idx": 2,
+    "base_custom_id": "base__t51__p2",
+    "force_custom_id": "force5__t51__p2",
+    "url": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+    "statement": "By 2050, an estimated one-third of the population in Japan is expected to be 65 and older.",
+    "page_chars": 114412
+  },
+  {
+    "task_id": 51,
+    "idx": 3,
+    "base_custom_id": "base__t51__p3",
+    "force_custom_id": "force5__t51__p3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7731274/",
+    "statement": "Japan is aging rapidly, with those over 65 already constituting 27.7% of the total population in 2017. This figure is the highest in the world and is projected to grow continuously up to 38.4% in 2065.",
+    "page_chars": 40887
+  },
+  {
+    "task_id": 51,
+    "idx": 4,
+    "base_custom_id": "base__t51__p4",
+    "force_custom_id": "force5__t51__p4",
+    "url": "https://nationalinterest.org/blog/buzz/japans-population-will-rapidly-age-and-shrink-20-percent-2050-89551",
+    "statement": "The 2019 Revision of World Population Prospects predicts the proportion of people aged 65 years and older in Japan will increase from the current level of 28% to 38% by 2050. During this period, Japan's population will shrink by nearly 20%.",
+    "page_chars": 6842
+  },
+  {
+    "task_id": 51,
+    "idx": 5,
+    "base_custom_id": "base__t51__p5",
+    "force_custom_id": "force5__t51__p5",
+    "url": "https://nationalinterest.org/blog/buzz/japans-population-will-rapidly-age-and-shrink-20-percent-2050-89551",
+    "statement": "IPSS projections suggest that the country's population aged 75 and over will increase by 20% from 2020 to 2040, while the increase will be limited to around 8% for those aged 65 and over. The most significant growth is projected for the 'oldest old population': 65% for those aged 85 and over, and more than 250% for those aged 100 and over.",
+    "page_chars": 6842
+  },
+  {
+    "task_id": 51,
+    "idx": 6,
+    "base_custom_id": "base__t51__p6",
+    "force_custom_id": "force5__t51__p6",
+    "url": "https://nationalinterest.org/blog/buzz/japans-population-will-rapidly-age-and-shrink-20-percent-2050-89551",
+    "statement": "IPSS projections expect the most significant growth in Japan's elderly population to occur in metropolitan regions, where there are currently relatively large working-age populations. In some prefectures in non-metropolitan regions, on the other hand, the size of the elderly population has already peaked and started to decline. In these areas, the proportion of the elderly in the local population continues to increase because the younger component is shrinking at an even faster pace.",
+    "page_chars": 6842
+  },
+  {
+    "task_id": 51,
+    "idx": 7,
+    "base_custom_id": "base__t51__p7",
+    "force_custom_id": "force5__t51__p7",
+    "url": "https://nationalinterest.org/blog/buzz/japans-population-will-rapidly-age-and-shrink-20-percent-2050-89551",
+    "statement": "Japan's population will shrink by nearly 20% by 2050.",
+    "page_chars": 6842
+  },
+  {
+    "task_id": 51,
+    "idx": 8,
+    "base_custom_id": "base__t51__p8",
+    "force_custom_id": "force5__t51__p8",
+    "url": "https://nationalinterest.org/blog/buzz/japans-population-will-rapidly-age-and-shrink-20-percent-2050-89551",
+    "statement": "In some prefectures in non-metropolitan regions, the size of the elderly population has already peaked and started to decline. In these areas, the proportion of the elderly in the local population continues to increase because the younger component is shrinking at an even faster pace.",
+    "page_chars": 6842
+  },
+  {
+    "task_id": 51,
+    "idx": 9,
+    "base_custom_id": "base__t51__p9",
+    "force_custom_id": "force5__t51__p9",
+    "url": "https://www.researchgate.net/publication/282122404_Elderly_Consumers_in_Japan_the_most_mature_Silver_market_worldwide",
+    "statement": "The demographic group of 65 years old and above is anticipated to be around 39% of the population by 2050.",
+    "page_chars": 1527
+  },
+  {
+    "task_id": 51,
+    "idx": 10,
+    "base_custom_id": "base__t51__p10",
+    "force_custom_id": "force5__t51__p10",
+    "url": "https://www.researchgate.net/publication/282122404_Elderly_Consumers_in_Japan_the_most_mature_Silver_market_worldwide",
+    "statement": "Retired seniors have more time that could be spent on leisure activities such as travel. When they retire, they are likely to be freed from child-raising costs, home loans and household responsibilities. Hence, they are more likely to travel more frequently, stay longer at destinations, travelling at off-peak holiday seasons, as well as travelling for longer distances, than the previous senior cohorts. The current cohort of seniors is in better health, at an increased educational level, and has more experience in travelling than the previous cohorts of seniors. This allows them to continue travelling internationally or domestically.",
+    "page_chars": 1527
+  },
+  {
+    "task_id": 51,
+    "idx": 11,
+    "base_custom_id": "base__t51__p11",
+    "force_custom_id": "force5__t51__p11",
+    "url": "https://www.researchgate.net/publication/282122404_Elderly_Consumers_in_Japan_the_most_mature_Silver_market_worldwide",
+    "statement": "Over the next three years, the average purchasing power of a household headed by someone in their 60s is projected to rise by about ¥ 580,000 (US$ 6,170) while figure for households headed by 30-something will fall by some ¥ 50,000. According to government data, households headed by people in their 60s have average savings of ¥ 22.88 million and debt of ¥ 2.17 million resulting in net savings of ¥ 20.71 million. These households also benefit from pension payments that do not decrease with deflation.",
+    "page_chars": 1527
+  },
+  {
+    "task_id": 51,
+    "idx": 12,
+    "base_custom_id": "base__t51__p12",
+    "force_custom_id": "force5__t51__p12",
+    "url": "https://www.researchgate.net/publication/282122404_Elderly_Consumers_in_Japan_the_most_mature_Silver_market_worldwide",
+    "statement": "Retired seniors have more time that could be spent on leisure activities such as travel. When they retire, they are likely to be freed from child-raising costs, home loans and household responsibilities. Hence, they are more likely to travel more frequently, stay longer at destinations, travelling at off-peak holiday seasons, as well as travelling for longer distances, than the previous senior cohorts.",
+    "page_chars": 1527
+  },
+  {
+    "task_id": 51,
+    "idx": 13,
+    "base_custom_id": "base__t51__p13",
+    "force_custom_id": "force5__t51__p13",
+    "url": "https://carnegieendowment.org/research/2024/10/japans-aging-society-as-a-technological-opportunity?center=middle-east&lang=en",
+    "statement": "In 2023, a government research institute predicted that Akita Prefecture, whose population has been shrinking the most rapidly among Japanese prefectures, would lose approximately 42% of its population by 2050. Its population was 960,000 in 2020, but it was predicted to fall to 560,000 by 2050. Following Akita, the populations of neighboring northern prefectures of Aomori and Iwate were predicted to fall by 39% and 35%, respectively, by 2050.",
+    "page_chars": 133262
+  },
+  {
+    "task_id": 51,
+    "idx": 14,
+    "base_custom_id": "base__t51__p14",
+    "force_custom_id": "force5__t51__p14",
+    "url": "https://carnegieendowment.org/research/2024/10/japans-aging-society-as-a-technological-opportunity?center=middle-east&lang=en",
+    "statement": "Healthcare costs for people over sixty-five are four times that of people under sixty-five, so as the sheer number of elderly people increases, costs increase far faster. Medical costs as a proportion of gross domestic product (GDP) surged from around 5 percent in the 2000s to 8.18 percent in 2021.",
+    "page_chars": 133262
+  },
+  {
+    "task_id": 51,
+    "idx": 15,
+    "base_custom_id": "base__t51__p15",
+    "force_custom_id": "force5__t51__p15",
+    "url": "https://carnegieendowment.org/research/2024/10/japans-aging-society-as-a-technological-opportunity?center=middle-east&lang=en",
+    "statement": "Healthcare costs for people over sixty-five are four times that of people under sixty-five, so as the sheer number of elderly people increases, costs increase far faster. Medical costs as a proportion of GDP surged from around 5 percent in the 2000s to 8.18 percent in 2021.",
+    "page_chars": 133262
+  },
+  {
+    "task_id": 51,
+    "idx": 16,
+    "base_custom_id": "base__t51__p16",
+    "force_custom_id": "force5__t51__p16",
+    "url": "https://carnegieendowment.org/research/2024/10/japans-aging-society-as-a-technological-opportunity?center=middle-east&lang=en",
+    "statement": "The government estimates that by 2030, between 20 percent to 22 percent of the population over age sixty-five will suffer from dementia. Given the high proportion of elderly people, this amounts to approximately one in fourteen to sixteen people in the entire country.",
+    "page_chars": 133262
+  },
+  {
+    "task_id": 51,
+    "idx": 17,
+    "base_custom_id": "base__t51__p17",
+    "force_custom_id": "force5__t51__p17",
+    "url": "https://www.researchandmarkets.com/reports/5877556/japan-health-insurance-market-region",
+    "statement": "The Japanese Health Insurance Market, valued at USD 140.78B in 2024, is projected to reach USD 221.57B by 2030, growing at a 7.9% CAGR.",
+    "page_chars": 56325
+  },
+  {
+    "task_id": 51,
+    "idx": 18,
+    "base_custom_id": "base__t51__p18",
+    "force_custom_id": "force5__t51__p18",
+    "url": "https://www.imarcgroup.com/japan-home-healthcare-market",
+    "statement": "The Japan home healthcare market size reached USD 27.2 Billion in 2024 and is expected to reach USD 54.6 Billion by 2033, representing a CAGR of 8.1% during 2025-2033.",
+    "page_chars": 22289
+  },
+  {
+    "task_id": 51,
+    "idx": 19,
+    "base_custom_id": "base__t51__p19",
+    "force_custom_id": "force5__t51__p19",
+    "url": "https://www.imarcgroup.com/japan-home-healthcare-market",
+    "statement": "The Kyushu-Okinawa region, characterized by its diverse geographic spread, exhibits growing demand for home healthcare services, particularly in remote areas. Providers emphasize telemedicine and mobile healthcare units to overcome geographic barriers. The market is fueled by government incentives aimed at rural healthcare development. Additionally, the region's aging population drives investments in home-based rehabilitation and elder care services, enhancing its market potential.",
+    "page_chars": 22289
+  },
+  {
+    "task_id": 51,
+    "idx": 20,
+    "base_custom_id": "base__t51__p20",
+    "force_custom_id": "force5__t51__p20",
+    "url": "https://www.imarcgroup.com/japan-home-healthcare-market",
+    "statement": "Significant elevation in technological innovations is further bolstering the expansion of Japan's home healthcare market. The incorporation of IoT-powered healthcare solutions, telemedicine, and remote monitoring equipment substantially improves service availability and efficacy, particularly in rural areas. Furthermore, numerous companies are actively utilizing AI-powered tools for customized care, which enhances patient outcomes and significantly lowers healthcare expenditure.",
+    "page_chars": 22289
+  },
+  {
+    "task_id": 51,
+    "idx": 21,
+    "base_custom_id": "base__t51__p21",
+    "force_custom_id": "force5__t51__p21",
+    "url": "https://www5.cao.go.jp/zenbun/wp-e/wp-je05/05-00302.html",
+    "statement": "According to a Cabinet Office questionnaire survey, among people in their 50s and elderly people aged over 60 there was a strong preference for travel, health and medical care, nursing care, etc.",
+    "page_chars": 82437
+  },
+  {
+    "task_id": 51,
+    "idx": 22,
+    "base_custom_id": "base__t51__p22",
+    "force_custom_id": "force5__t51__p22",
+    "url": "https://www5.cao.go.jp/zenbun/wp-e/wp-je05/05-00302.html",
+    "statement": "Looking only at people in the second half of their 50s, including the Dankai generation, they have a relatively strong willingness to consume housing-related products and services, including housing improvements, with their lives after their approaching retirement in mind, etc. Furthermore, looking at the results by gender, females had a higher willingness to spend than males for items such as travel and food products, health-related products and services, and clothing.",
+    "page_chars": 82437
+  },
+  {
+    "task_id": 51,
+    "idx": 23,
+    "base_custom_id": "base__t51__p23",
+    "force_custom_id": "force5__t51__p23",
+    "url": "https://www5.cao.go.jp/zenbun/wp-e/wp-je05/05-00302.html",
+    "statement": "However, females had a higher willingness to spend than males for items such as clothing.",
+    "page_chars": 82437
+  },
+  {
+    "task_id": 51,
+    "idx": 24,
+    "base_custom_id": "base__t51__p24",
+    "force_custom_id": "force5__t51__p24",
+    "url": "https://kadence.com/en-us/unlocking-japans-market-potential-5-key-consumer-segments-to-target-for-growth/",
+    "statement": "Healthcare naturally sits at the forefront of elderly priorities. Japan's healthcare market is projected to grow significantly, fueled by this demographic trend. Alongside healthcare, there is a burgeoning demand for retirement planning services and products specifically designed for the elderly.",
+    "page_chars": 17464
+  },
+  {
+    "task_id": 51,
+    "idx": 25,
+    "base_custom_id": "base__t51__p25",
+    "force_custom_id": "force5__t51__p25",
+    "url": "https://scalingyourcompany.com/guide-to-emerging-consumer-trends-in-japan/",
+    "statement": "The demand for home healthcare services, prescription drugs, and medical care is rising. There is a growing demand for goods like health supplements, mobility assistance, and blood pressure monitors. Firms such as Omron and Panasonic are broadening their selection of health monitoring devices designed specifically for elderly people.",
+    "page_chars": 21205
+  },
+  {
+    "task_id": 51,
+    "idx": 26,
+    "base_custom_id": "base__t51__p26",
+    "force_custom_id": "force5__t51__p26",
+    "url": "https://scalingyourcompany.com/guide-to-emerging-consumer-trends-in-japan/",
+    "statement": "With the growing popularity of electric scooters, bicycles, and car-sharing programs, urban mobility is also changing.",
+    "page_chars": 21205
+  },
+  {
+    "task_id": 51,
+    "idx": 27,
+    "base_custom_id": "base__t51__p27",
+    "force_custom_id": "force5__t51__p27",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "Expenditures on food represent the largest consumption item of the elderly. Engel's coefficient, or the proportion of income spent on food, is said to be high for elderly people, but young people in surveys spent a similar amount. Where food expenditures differ is in the food that is bought. The elderly prefer fresh fish, fresh vegetables, and fresh fruits. In contrast, young singles spend less on such items and more on eating out. This tendency also holds for households of two or more people.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 28,
+    "base_custom_id": "base__t51__p28",
+    "force_custom_id": "force5__t51__p28",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "Of their consumption expenditures, the elderly devote smaller shares for housing, clothing and footwear, and transportation expenses. They spend less on housing since more of them own their own homes. With a lower home owner ratio than the elderly, young people assign a considerable portion of the household budget to rent.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 29,
+    "base_custom_id": "base__t51__p29",
+    "force_custom_id": "force5__t51__p29",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "Elderly males spend hardly anything on clothing or shoes.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 30,
+    "base_custom_id": "base__t51__p30",
+    "force_custom_id": "force5__t51__p30",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "Elderly's low transportation expenses are likely explained by the substantial amount of time they spend walking rather than traveling by vehicle.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 31,
+    "base_custom_id": "base__t51__p31",
+    "force_custom_id": "force5__t51__p31",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "The elderly are often viewed as enjoying active lives of leisure, filled with travel and shopping. This image, however, is most likely the product of extensive marketing efforts by companies hoping to sell them products and services. Certainly, there are many people who spend their money eagerly on travel packages and lodging in the first half of their 60s. As they increase further in age, however, the elderly tend to cut back on expenditures for culture and recreation.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 32,
+    "base_custom_id": "base__t51__p32",
+    "force_custom_id": "force5__t51__p32",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "A somewhat surprising finding is the gradual decrease of their own culture and recreation expenditures even as social expenses—spending on people outside their households—remain high. While young people spend very little on social expenses, many elderly spend about the same amount as during their working years. Gifts represent a major component of social expenses. The elderly spend freely on their grandchildren, and it is possible that such spending is included in social expenses.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 33,
+    "base_custom_id": "base__t51__p33",
+    "force_custom_id": "force5__t51__p33",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "On a household basis, the average monthly consumption of households aged less than 60 is ¥275,000, exceeding the ¥230,000 of households aged 60 and older. Most households aged less than 60 are worker households, and most households aged 60 and older consist of retirees. As household ages increase, high-income households of people in their 50s gradually become households of people aged 60 and older, causing average consumption per household to decline. The graying of society in Japan is placing downward pressure on economic growth. Theoretically, rising income for households aged 60 and older could drive economic growth. It is, however, difficult to envision senior consumption increasing in a future where social security benefits are reduced. While the public pension system allows for the cost-of-living adjustment of benefits, this increase is adjusted downward in accordance with certain macroeconomic indicators.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 34,
+    "base_custom_id": "base__t51__p34",
+    "force_custom_id": "force5__t51__p34",
+    "url": "https://www.nippon.com/en/in-depth/a04901/",
+    "statement": "Despite broader stagnation, consumption by elderly people has trended upward for more than a decade. The consumption expenditures of households of people aged 60 and older have grown by an annual average of 3.1% between 2003 and 2014. Such growth averaged 4.4% between 2010 and 2014, sustaining overall personal consumption in the years after the global economic crisis. Senior consumption, defined as the consumption of households where the head of the household is aged 60 or older, was estimated at ¥115 trillion in 2014. This is 48% of overall personal consumption and corresponds to 24% of nominal GDP. This impressive figure for senior consumption, however, merely reflects demographic changes that have occurred over the years.",
+    "page_chars": 15562
+  },
+  {
+    "task_id": 51,
+    "idx": 35,
+    "base_custom_id": "base__t51__p35",
+    "force_custom_id": "force5__t51__p35",
+    "url": "https://www.grandviewresearch.com/horizon/outlook/functional-foods-market/japan",
+    "statement": "The functional foods market in Japan is expected to reach a projected revenue of US$ 76,159.4 million by 2030, with a compound annual growth rate of 8.7% from 2024 to 2030.",
+    "page_chars": 1572
+  },
+  {
+    "task_id": 51,
+    "idx": 36,
+    "base_custom_id": "base__t51__p36",
+    "force_custom_id": "force5__t51__p36",
+    "url": "https://www.grandviewresearch.com/horizon/outlook/functional-foods-market/japan",
+    "statement": "Rapidly increasing middle class population coupled with highly health conscious aging population in the region are major drivers of the functional foods market in the country. Additionally, growing health issues related to adoption of an unbalanced western diet, product safety and long office hours are some other factors driving consumer interest towards high performance functional food products. Numerous policies formulated by the Japanese government in favor of disease prevention in order to reduce the medical costs related to an aging population has also led to diet and lifestyle changes among consumers, positively influencing the functional food industry in the region.",
+    "page_chars": 1572
+  },
+  {
+    "task_id": 51,
+    "idx": 37,
+    "base_custom_id": "base__t51__p37",
+    "force_custom_id": "force5__t51__p37",
+    "url": "https://www.grandviewresearch.com/horizon/outlook/functional-foods-market/japan",
+    "statement": "Rapidly increasing middle class population coupled with highly health conscious aging population in the region are major drivers of the functional foods market in the country.",
+    "page_chars": 1572
+  },
+  {
+    "task_id": 51,
+    "idx": 38,
+    "base_custom_id": "base__t51__p38",
+    "force_custom_id": "force5__t51__p38",
+    "url": "https://www.fortunebusinessinsights.com/japan-food-service-market-107650",
+    "statement": "The Japan food service market size was valued at $214.35 billion in 2022 and is projected to grow to $475.46 billion by 2030. The young population and the elderly drive Japan's industry's growth. Japan's food industry is highly competitive as both local and foreign travelers in the country expect innovative and high-quality food items.",
+    "page_chars": 1582
+  },
+  {
+    "task_id": 51,
+    "idx": 39,
+    "base_custom_id": "base__t51__p39",
+    "force_custom_id": "force5__t51__p39",
+    "url": "https://www.reuters.com/world/asia-pacific/japans-elderly-population-living-alone-jump-47-by-2050-research-2024-04-12/",
+    "statement": "The number of senior citizens living alone in Japan will likely jump 47% by 2050, according to a government-affiliated research institute. The number of single-person households is expected to reach 23.3 million in 2050, accounting for 44.3% of total households. That would be higher than 38% in 2020, the National Institute of Population and Social Security Research said. Of those one-person households, senior citizens aged 65 or older will likely represent 46.5% in 2050, compared with 34.9% in 2020.",
+    "page_chars": 58
+  },
+  {
+    "task_id": 51,
+    "idx": 40,
+    "base_custom_id": "base__t51__p40",
+    "force_custom_id": "force5__t51__p40",
+    "url": "https://carterjmrn.com/blog/japans-seniors-market-deeper-look-reveals-ample-opportunities/",
+    "statement": "The Dankai (and the age groups between 50-65 that follow them) are distinct from their elders in that they have more leisure time, more money and avid interests. They are more active and spend more on personal interests and convenience; they're also more open-minded to foreign products. The longer-living, healthy seniors of today are more inclined to enjoy outdoor activities such as hiking, golf, and gardening. Their interest in fitness, hobbies and personal development translates to gear, clothing and accessories.",
+    "page_chars": 8431
+  },
+  {
+    "task_id": 51,
+    "idx": 41,
+    "base_custom_id": "base__t51__p41",
+    "force_custom_id": "force5__t51__p41",
+    "url": "https://carterjmrn.com/blog/japans-seniors-market-deeper-look-reveals-ample-opportunities/",
+    "statement": "Japan's older consumers make up a vast group that is both multifaceted and dynamic. To put it simply, 70-years-olds are not the same as 85-year-olds. Needs and behavior change greatly with aging in terms of mobility and frailty, efforts to maintain youthfulness and easing isolation.",
+    "page_chars": 8431
+  },
+  {
+    "task_id": 51,
+    "idx": 42,
+    "base_custom_id": "base__t51__p42",
+    "force_custom_id": "force5__t51__p42",
+    "url": "https://wpic.co/blog/insights-japan-key-consumer-segments/",
+    "statement": "According to Euromonitor, Japan's silver consumers favour quality above all else. They're buying fewer items but are willing to pay top yen for products that are top-notch, ethically produced, and transparent about where they come from. Customer service is non-negotiable. This is a group that knows what they want, and they're not afraid to insist on it.",
+    "page_chars": 11285
+  },
+  {
+    "task_id": 51,
+    "idx": 43,
+    "base_custom_id": "base__t51__p43",
+    "force_custom_id": "force5__t51__p43",
+    "url": "https://www.ulpa.jp/post/mastering-japanese-consumers-marketing-to-seniors-in-japan",
+    "statement": "The Deloitte report, \"The Silver Avalanche,\" highlights the rapid ageing in Asia, including Japan, and the economic impact this demographic shift will have. By 2030, the elderly over 50 will constitute 32% of the Asia-Pacific population but are expected to contribute 52% of the total Asia-Pacific consumer expenditure. The report emphasizes the growing digital adoption among the elderly, with smartphone penetration for those over 50 growing at 22% annually, which is 2.4 times faster than for the population aged 18-34.",
+    "page_chars": 27405
+  },
+  {
+    "task_id": 51,
+    "idx": 44,
+    "base_custom_id": "base__t51__p44",
+    "force_custom_id": "force5__t51__p44",
+    "url": "https://www.ulpa.jp/post/mastering-japanese-consumers-marketing-to-seniors-in-japan",
+    "statement": "The report emphasizes the growing digital adoption among the elderly, with smartphone penetration for those over 50 growing at 22% annually, which is 2.4 times faster than for the population aged 18-34.",
+    "page_chars": 27405
+  },
+  {
+    "task_id": 55,
+    "idx": 0,
+    "base_custom_id": "base__t55__p0",
+    "force_custom_id": "force5__t55__p0",
+    "url": "https://www.quantifiedstrategies.com/trading-performance/",
+    "statement": "Trading performance and strategy metrics are parameters used to evaluate the effectiveness and risk of trading strategies. They include metrics such as drawdown, Sharpe Ratio, profit factor, CAR/MDD, RAR/MDD, and Ulcer Index, among others. These metrics provide quantitative measures that help traders understand the profitability, risk-adjusted returns, and downside volatility of their strategies.",
+    "page_chars": 32059
+  },
+  {
+    "task_id": 55,
+    "idx": 1,
+    "base_custom_id": "base__t55__p1",
+    "force_custom_id": "force5__t55__p1",
+    "url": "https://www.quantifiedstrategies.com/trading-performance/",
+    "statement": "Sharpe Ratio: The Sharpe ratio is the most widely used performance metric in backtesting and trading. It measures the risk-adjusted return of a trading strategy by taking into account the volatility of returns. A higher Sharpe ratio indicates a better risk-adjusted return.",
+    "page_chars": 32059
+  },
+  {
+    "task_id": 55,
+    "idx": 2,
+    "base_custom_id": "base__t55__p2",
+    "force_custom_id": "force5__t55__p2",
+    "url": "https://www.quantifiedstrategies.com/trading-performance/",
+    "statement": "Drawdown: Drawdown measures the decline in the value of a trading account from its peak to its lowest point. It helps traders understand the potential losses they might incur during periods of market downturns.",
+    "page_chars": 32059
+  },
+  {
+    "task_id": 55,
+    "idx": 3,
+    "base_custom_id": "base__t55__p3",
+    "force_custom_id": "force5__t55__p3",
+    "url": "https://www.quantifiedstrategies.com/trading-performance/",
+    "statement": "Profit Factor: The profit factor assesses the relationship between gross profits and gross losses. A good profit factor, preferably above 1.75, suggests a healthy balance between profits and losses, avoiding extreme numbers that might indicate overfitting.",
+    "page_chars": 32059
+  },
+  {
+    "task_id": 55,
+    "idx": 4,
+    "base_custom_id": "base__t55__p4",
+    "force_custom_id": "force5__t55__p4",
+    "url": "https://www.marketfeed.com/read/en/how-to-evaluate-an-algo-trading-strategy",
+    "statement": "Profit & loss (P&L) is probably the simplest metric that can be used to describe any trading strategy. While evaluating P&L, don't just focus on the absolute numbers. Instead, consider the following factors: Absolute P&L: The total amount of money made or lost by the strategy. This provides a very basic measure of profitability. Relative P&L: The return as a percentage of the initial investment. This gives a sense of how effectively it uses capital.",
+    "page_chars": 9070
+  },
+  {
+    "task_id": 55,
+    "idx": 5,
+    "base_custom_id": "base__t55__p5",
+    "force_custom_id": "force5__t55__p5",
+    "url": "https://www.marketfeed.com/read/en/how-to-evaluate-an-algo-trading-strategy",
+    "statement": "However, the Sharpe ratio has its shortcomings. It assumes a normal distribution of returns and uses standard deviation as a measure of risk. The Sortino Ratio solves this by looking only at downside volatility, offering a more accurate measure of risk in cases where protecting against losses is the primary concern.",
+    "page_chars": 9070
+  },
+  {
+    "task_id": 55,
+    "idx": 6,
+    "base_custom_id": "base__t55__p6",
+    "force_custom_id": "force5__t55__p6",
+    "url": "https://www.marketfeed.com/read/en/how-to-evaluate-an-algo-trading-strategy",
+    "statement": "Maximum drawdown (MDD) is a key risk metric that shows the biggest drop in a portfolio or strategy's value from its highest point to its lowest. Usually, it is expressed in percentage terms and shows the worst case you may face with a certain strategy. Suppose your strategy's value reached ₹1,00,000 and then fell to ₹80,000 before resuming its upward trend; the maximum drawdown here would be 20%.",
+    "page_chars": 9070
+  },
+  {
+    "task_id": 55,
+    "idx": 7,
+    "base_custom_id": "base__t55__p7",
+    "force_custom_id": "force5__t55__p7",
+    "url": "https://www.marketfeed.com/read/en/how-to-evaluate-an-algo-trading-strategy",
+    "statement": "Sharpe ratio: The Sharpe ratio is a major metric for risk-adjusted returns. It measures excess return against one unit of deviation in investment strategy, thereby providing insight into how well the strategy rewards the risk it is taking on.",
+    "page_chars": 9070
+  },
+  {
+    "task_id": 55,
+    "idx": 8,
+    "base_custom_id": "base__t55__p8",
+    "force_custom_id": "force5__t55__p8",
+    "url": "https://www.marketfeed.com/read/en/how-to-evaluate-an-algo-trading-strategy",
+    "statement": "The Sortino Ratio solves this by looking only at downside volatility, offering a more accurate measure of risk in cases where protecting against losses is the primary concern.",
+    "page_chars": 9070
+  },
+  {
+    "task_id": 55,
+    "idx": 9,
+    "base_custom_id": "base__t55__p9",
+    "force_custom_id": "force5__t55__p9",
+    "url": "https://www.marketfeed.com/read/en/how-to-evaluate-an-algo-trading-strategy",
+    "statement": "Maximum drawdown (MDD) is a key risk metric that shows the biggest drop in a portfolio or strategy's value from its highest point to its lowest. Usually, it is expressed in percentage terms and shows the worst case you may face with a certain strategy. Suppose your strategy's value reached ₹1,00,000 and then fell to ₹80,000 before resuming its upward trend; the maximum drawdown here would be 20%. There are a variety of reasons why understanding MDD is important: Risk Assessment: It will help you get an idea of the possible downside risk that exists concerning your strategy.",
+    "page_chars": 9070
+  },
+  {
+    "task_id": 55,
+    "idx": 10,
+    "base_custom_id": "base__t55__p10",
+    "force_custom_id": "force5__t55__p10",
+    "url": "https://tradetron.tech/blog/how-to-evaluate-the-performance-of-algorithmic-trading-strategies",
+    "statement": "Win rate is a performance metric that measures the percentage of profitable trades relative to the total number of trades executed by a trading strategy. It is a measure of a trading strategy's ability to generate profitable trades and is often used to evaluate the strategy's historical performance. Win rate provides you with a measure of your trading strategy's ability to generate profitable trades. The higher the win rate, the greater the percentage of profitable trades generated by the strategy.",
+    "page_chars": 8486
+  },
+  {
+    "task_id": 55,
+    "idx": 11,
+    "base_custom_id": "base__t55__p11",
+    "force_custom_id": "force5__t55__p11",
+    "url": "https://tradetron.tech/blog/how-to-evaluate-the-performance-of-algorithmic-trading-strategies",
+    "statement": "While some metrics, like the Maximum Drawdown, allow investors to monitor the risks associated with an investment portfolio, others, like the Win Rate, are better suited for monitoring effectiveness. What metrics you choose to monitor and include in your performance reports depends entirely on your immediate investment goals, objectives, and philosophies. It is usually a good idea to give equal importance to risk-based and performance-based metrics to gain a holistic perspective on your portfolio's overall performance.",
+    "page_chars": 8486
+  },
+  {
+    "task_id": 55,
+    "idx": 12,
+    "base_custom_id": "base__t55__p12",
+    "force_custom_id": "force5__t55__p12",
+    "url": "https://research.macrosynergy.com/measuring-value-added-of-algorithmic-trading-strategies/",
+    "statement": "Standard performance statistics are insufficient and potentially misleading for evaluating algorithmic trading strategies. Metrics based on prediction errors mistakenly assume that all errors matter equally. Metrics based on classification accuracy disregard the magnitudes of errors.",
+    "page_chars": 13988
+  },
+  {
+    "task_id": 55,
+    "idx": 13,
+    "base_custom_id": "base__t55__p13",
+    "force_custom_id": "force5__t55__p13",
+    "url": "https://research.macrosynergy.com/measuring-value-added-of-algorithmic-trading-strategies/",
+    "statement": "And traditional performance ratios, such as Sharpe, Sortino and Calmar are affected by factors outside the algorithm, such as asset class performance, and rely on the normal distribution of returns. Therefore, a new paper proposes a discriminant ratio ('D-ratio') that measures an algorithm's success in improving risk-adjusted returns versus a related buy-and-hold portfolio. Roughly speaking, the metric divides annual return by a value-at-risk metric that does not rely on normality and then divides it by a similar ratio for the buy-and-hold portfolio. The metric can be decomposed into the contributions of return enhancement and risk reduction.",
+    "page_chars": 13988
+  },
+  {
+    "task_id": 55,
+    "idx": 14,
+    "base_custom_id": "base__t55__p14",
+    "force_custom_id": "force5__t55__p14",
+    "url": "https://www.quantifiedstrategies.com/adaptability-and-flexibility-in-trading/",
+    "statement": "Adaptability and flexibility in trading are key to navigating market changes. This article covers strategies to improve these skills, helping you manage risks.",
+    "page_chars": 16106
+  },
+  {
+    "task_id": 55,
+    "idx": 15,
+    "base_custom_id": "base__t55__p15",
+    "force_custom_id": "force5__t55__p15",
+    "url": "https://www.quantifiedstrategies.com/adaptability-and-flexibility-in-trading/",
+    "statement": "A crucial aspect of an adaptive trading system is employing diverse adaptive trading systems tailored to different market regimes. This could involve techniques such as news trading or trend following, depending on the market environment. AI-driven trading platforms can enhance performance by learning from past trades and continuously optimizing trading strategies. Tools for automated trading can help traders respond swiftly to market shifts.",
+    "page_chars": 16106
+  },
+  {
+    "task_id": 55,
+    "idx": 16,
+    "base_custom_id": "base__t55__p16",
+    "force_custom_id": "force5__t55__p16",
+    "url": "https://www.quantifiedstrategies.com/adaptability-and-flexibility-in-trading/",
+    "statement": "A crucial aspect of an adaptive trading system is employing diverse adaptive trading systems tailored to different market regimes. This could involve techniques such as news trading or trend following, depending on the market environment. AI-driven trading platforms can enhance performance by learning from past trades and continuously optimizing trading strategies. Tools for automated trading can help traders respond swiftly to market shifts. Effective risk management and position sizing are integral to both individual strategies and the overall portfolio. Continuous evaluation of an adaptive trading system's performance helps identify strengths and weaknesses, prompting necessary refinements. Dynamic strategy switching involves changing trading approaches based on predefined criteria that relate to current market conditions. Incorporating these elements helps traders develop a robust, adaptive trading system for various market conditions.",
+    "page_chars": 16106
+  },
+  {
+    "task_id": 55,
+    "idx": 17,
+    "base_custom_id": "base__t55__p17",
+    "force_custom_id": "force5__t55__p17",
+    "url": "https://www.pyquantnews.com/free-python-resources/guide-to-quantitative-trading-strategies-and-backtesting",
+    "statement": "Backtesting is crucial for evaluating the potential effectiveness of quantitative trading strategies. By simulating past market conditions, traders gain insights into how their strategies might perform in the future. Data Collection: The first step in backtesting is collecting historical data.",
+    "page_chars": 10988
+  },
+  {
+    "task_id": 55,
+    "idx": 18,
+    "base_custom_id": "base__t55__p18",
+    "force_custom_id": "force5__t55__p18",
+    "url": "https://www.pyquantnews.com/free-python-resources/guide-to-quantitative-trading-strategies-and-backtesting",
+    "statement": "This helps in understanding how the strategy would have performed under different market conditions. Evaluation: After the simulation, the results are analyzed to evaluate the strategy's performance. Key metrics to consider include return on investment, win/loss ratio, maximum drawdown, and Sharpe ratio.",
+    "page_chars": 10988
+  },
+  {
+    "task_id": 55,
+    "idx": 19,
+    "base_custom_id": "base__t55__p19",
+    "force_custom_id": "force5__t55__p19",
+    "url": "https://www.pyquantnews.com/free-python-resources/guide-to-quantitative-trading-strategies-and-backtesting",
+    "statement": "Backtesting is a valuable tool, but it has challenges and limitations. Understanding these can help traders improve their strategies. Overfitting: This occurs when a model is too closely fitted to the historical data, capturing noise rather than underlying patterns. Overfitted models may perform well on historical data but fail in live trading. Data Snooping: Data snooping refers to the misuse of historical data to develop a strategy. This can lead to overly optimistic results that do not hold up in real trading conditions. Market Changes: Historical data may not always reflect future market conditions.",
+    "page_chars": 10988
+  },
+  {
+    "task_id": 55,
+    "idx": 20,
+    "base_custom_id": "base__t55__p20",
+    "force_custom_id": "force5__t55__p20",
+    "url": "https://userpilot.com/blog/quantitative-metrics/",
+    "statement": "Most importantly, quantitative metrics allow businesses to compare their performance against industry benchmarks and understand where they stand in the market. To get started, check this SaaS product metrics benchmark report our team at Userpilot created based on quantitative metrics from 547 companies.",
+    "page_chars": 22790
+  },
+  {
+    "task_id": 55,
+    "idx": 21,
+    "base_custom_id": "base__t55__p21",
+    "force_custom_id": "force5__t55__p21",
+    "url": "https://quant.stackexchange.com/questions/16960/sharpe-ratio-vs-net-profit-vs-max-drawdown",
+    "statement": "Many traders look at Sortino ratios (looking specifically at downside stdev), or Calmar ratios (excess return/max drawdown), as more reasonable measures of an algorithm's performance. Since leverage is limited, none of these ratios replaces looking at actual returns.",
+    "page_chars": 29886
+  },
+  {
+    "task_id": 55,
+    "idx": 22,
+    "base_custom_id": "base__t55__p22",
+    "force_custom_id": "force5__t55__p22",
+    "url": "https://wemastertrade.com/what-is-quantitative-trading/",
+    "statement": "Value at Risk (VaR): Key metrics to monitor: Value at Risk (VaR), maximum drawdown, and volatility. Pro Tip: Diversify your portfolio by applying multiple strategies across different markets and timeframes to reduce risk concentration. Markets are dynamic, and successful quantitative traders need to adapt.",
+    "page_chars": 11019
+  },
+  {
+    "task_id": 55,
+    "idx": 23,
+    "base_custom_id": "base__t55__p23",
+    "force_custom_id": "force5__t55__p23",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0264999322000785",
+    "statement": "Market regime performance: To assess the validity of our approach we implement a validation framework based on two pillars. We apply the four methodologies to simulated time series with known variance and known volatility regimes. Then, we evaluate the economic usefulness of the approach by using the detected regimes to filter a mean reversion investment strategy on the SPY, a tradable ETF based on the S&P 500. The reason behind this approach is that the convergence of prices towards the unconditional mean is generally quicker during highly volatile market regimes because of the lower demand for the momentum factor in response to the changing economic environment towards a contractionary one. As such, accounting for volatility regimes may be crucial to an optimal investment strategy as it allows to quickly react to structural changes in financial markets.",
+    "page_chars": 1931
+  },
+  {
+    "task_id": 55,
+    "idx": 24,
+    "base_custom_id": "base__t55__p24",
+    "force_custom_id": "force5__t55__p24",
+    "url": "https://www.quantifiedstrategies.com/market-regime-indicators/",
+    "statement": "Regime detection capability: A market regime indicator is a tool used by investors and analysts to categorize the current state of a financial market, such as bull markets, bear markets, or range-bound markets. It provides insights into market sentiment, trends, and risks, aiding in informed investment decisions. Market regimes can be identified through a combination of quantitative and qualitative analysis. Common methods include analyzing price trends, volatility measures (e.g., VIX), economic indicators, sentiment analysis, and technical analysis using indicators like moving averages and relative strength.",
+    "page_chars": 11443
+  },
+  {
+    "task_id": 55,
+    "idx": 25,
+    "base_custom_id": "base__t55__p25",
+    "force_custom_id": "force5__t55__p25",
+    "url": "https://www.buildalpha.com/robustness-testing-guide/",
+    "statement": "A stress test or statistical test to help validate or break an algorithmic trading strategy prior to risking real capital. Robustness tests help identify trading strategies that may fail in live trading prior to risking hard earned money. Avoiding bad trades and trading systems can be equally as important to reaching your trading goals as finding good strategies. Trading losses make trading so much harder! Warren Buffet, the greatest investor to ever live, is quoted as saying, \"the first rule of an investment is never lose money. And the second rule of an investment is never forget the first rule.\" Robustness testing or checks are stress test methods for measuring reliability in systems. These methods have the ability to identify lying backtests, determine sufficient risk capital, and avoid catastrophic strategies before you potentially lose real capital.",
+    "page_chars": 83
+  },
+  {
+    "task_id": 55,
+    "idx": 26,
+    "base_custom_id": "base__t55__p26",
+    "force_custom_id": "force5__t55__p26",
+    "url": "https://www.buildalpha.com/robustness-testing-guide/",
+    "statement": "Parameter sensitivity: In this case, we want to see values 18 to 22 produce similar backtest metrics. If the parameter values next to the optimal parameter setting causes a large drop in performance, then the optimal parameter setting is too fragile and likely just overfit to the historical data. This trouble can be easily avoided by using 3D surface graphs. Choosing a parameter value here is too risky as the performance nearby drops significantly. On the other hand, choosing a parameter value in the red section provides a greater perceived margin of safety as the neighboring values show similar performance. Build Alpha takes parameter optimization one step farther equipping you with an additional robust check to the parameter selection process. Build Alpha enables the trader to add noise-adjusted samples to the optimization process so Build Alpha will find what parameter settings work best across all the noise-adjusted sample.",
+    "page_chars": 83
+  },
+  {
+    "task_id": 55,
+    "idx": 27,
+    "base_custom_id": "base__t55__p27",
+    "force_custom_id": "force5__t55__p27",
+    "url": "https://pineindicators.com/trading-strategy-evaluation-techniques/",
+    "statement": "Real-time strategy evaluation is a critical component in modern trading systems. Unlike traditional backtesting methods, real-time evaluation allows traders to assess and adapt their strategies as market conditions evolve. Real-time performance metrics provide immediate feedback on strategy effectiveness. You can implement adaptive parameters that automatically adjust based on: These metrics help identify strategy deterioration before significant losses occur. By implementing automated monitoring systems, you can set predefined thresholds that trigger strategy adjustments or trading suspensions when performance metrics fall below acceptable levels. Consider using sliding window analysis to evaluate recent performance against historical results. This approach helps detect strategy decay and provides early warning signals for necessary adjustments in your trading parameters.",
+    "page_chars": 116
+  },
+  {
+    "task_id": 56,
+    "idx": 0,
+    "base_custom_id": "base__t56__p0",
+    "force_custom_id": "force5__t56__p0",
+    "url": "https://en.wikipedia.org/wiki/First-price_sealed-bid_auction",
+    "statement": "Finding a Bayesian Nash equilibrium in first-price sealed-bid auctions presents an interesting challenge, which becomes particularly difficult even with just two bidders when they are asymmetric.",
+    "page_chars": 16404
+  },
+  {
+    "task_id": 56,
+    "idx": 1,
+    "base_custom_id": "base__t56__p1",
+    "force_custom_id": "force5__t56__p1",
+    "url": "https://en.wikipedia.org/wiki/Auction_theory",
+    "statement": "The asymmetric model in auction theory assumes that bidders are separated into different classes that draw valuations from different distributions (for example, dealers and collectors in an antique auction).",
+    "page_chars": 51538
+  },
+  {
+    "task_id": 56,
+    "idx": 2,
+    "base_custom_id": "base__t56__p2",
+    "force_custom_id": "force5__t56__p2",
+    "url": "https://en.wikipedia.org/wiki/Auction_theory",
+    "statement": "In a recent working paper on general asymmetric auctions, Riley (2022) characterized equilibrium bids for all valuation distributions, where each buyer's valuation can be positively or negatively correlated.",
+    "page_chars": 51538
+  },
+  {
+    "task_id": 56,
+    "idx": 3,
+    "base_custom_id": "base__t56__p3",
+    "force_custom_id": "force5__t56__p3",
+    "url": "https://en.wikipedia.org/wiki/Auction_theory",
+    "statement": "An interesting question examined is whether it might ever be more profitable to design a mechanism that awards the item to a bidder other than one with the highest value.",
+    "page_chars": 51538
+  },
+  {
+    "task_id": 56,
+    "idx": 4,
+    "base_custom_id": "base__t56__p4",
+    "force_custom_id": "force5__t56__p4",
+    "url": "https://en.wikipedia.org/wiki/Auction_theory",
+    "statement": "Surprisingly, this is the case.",
+    "page_chars": 51538
+  },
+  {
+    "task_id": 56,
+    "idx": 5,
+    "base_custom_id": "base__t56__p5",
+    "force_custom_id": "force5__t56__p5",
+    "url": "https://en.wikipedia.org/wiki/Auction_theory",
+    "statement": "As Maskin and Riley showed, this is equivalent to excluding bids over certain intervals above the optimal reserve price.",
+    "page_chars": 51538
+  },
+  {
+    "task_id": 56,
+    "idx": 6,
+    "base_custom_id": "base__t56__p6",
+    "force_custom_id": "force5__t56__p6",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022053119301231",
+    "statement": "For two bidders with asymmetrically drawn valuations from the same support, no general closed-form solution is known.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 56,
+    "idx": 7,
+    "base_custom_id": "base__t56__p7",
+    "force_custom_id": "force5__t56__p7",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022053119301231",
+    "statement": "Asymmetric auctions have been approached by perturbation analysis in works by Fibich and Gavious, Fibich et al., and Lebrun.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 56,
+    "idx": 8,
+    "base_custom_id": "base__t56__p8",
+    "force_custom_id": "force5__t56__p8",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022053119301231",
+    "statement": "Analytical solutions exist for only a few particular distributions. For example, Maskin and Riley and Kaplan and Zamir provided solutions for uniform distributions, while Plum and Cheng addressed power distributions.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 56,
+    "idx": 9,
+    "base_custom_id": "base__t56__p9",
+    "force_custom_id": "force5__t56__p9",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022053119301231",
+    "statement": "Under asymmetric value distributions, the first-price and second-price auctions no longer yield the same revenue, with the revenue ranking depending on the asymmetry of the value distributions.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 56,
+    "idx": 10,
+    "base_custom_id": "base__t56__p10",
+    "force_custom_id": "force5__t56__p10",
+    "url": "https://economics.stackexchange.com/questions/6808/system-of-differential-equations-asymmetric-first-price-auction",
+    "statement": "When formulating the equilibrium conditions, we derive a system in the form: (g_{-i}(b))' = \\frac{F_{-i}(g_{-i}(b))}{f_{-i}(g_{-i}(b))} \\cdot \\frac{1}{g_{i}(b) - b}.",
+    "page_chars": 39041
+  },
+  {
+    "task_id": 56,
+    "idx": 11,
+    "base_custom_id": "base__t56__p11",
+    "force_custom_id": "force5__t56__p11",
+    "url": "https://economics.stackexchange.com/questions/6808/system-of-differential-equations-asymmetric-first-price-auction",
+    "statement": "At equilibrium, we have boundary conditions including that the highest types of both bidders submit the same maximum bid (β₁(3) = β₂(3) in the example), and by individual rationality, the lowest possible type of a bidder bids zero (β₂(0) = 0 implies g₂(0) = 0).",
+    "page_chars": 39041
+  },
+  {
+    "task_id": 56,
+    "idx": 12,
+    "base_custom_id": "base__t56__p12",
+    "force_custom_id": "force5__t56__p12",
+    "url": "https://economics.stackexchange.com/questions/6808/system-of-differential-equations-asymmetric-first-price-auction",
+    "statement": "For some special cases, a \"guess and verify\" approach can be used by postulating some functional forms.",
+    "page_chars": 39041
+  },
+  {
+    "task_id": 56,
+    "idx": 13,
+    "base_custom_id": "base__t56__p13",
+    "force_custom_id": "force5__t56__p13",
+    "url": "https://economics.stackexchange.com/questions/6808/system-of-differential-equations-asymmetric-first-price-auction",
+    "statement": "For instance, assuming g₁(b) = αb + β and g₂(b) = γb + δ and solving for the values of the coefficients that satisfy the system of differential equations.",
+    "page_chars": 39041
+  },
+  {
+    "task_id": 56,
+    "idx": 14,
+    "base_custom_id": "base__t56__p14",
+    "force_custom_id": "force5__t56__p14",
+    "url": "https://www.researchgate.net/publication/4768081_Uniqueness_of_the_equilibrium_in_first-price_auctions",
+    "statement": "This system of differential equations is derived from a family of first-order conditions, as shown by multiple researchers including Lizzeri and Persico, Maskin and Riley, and Lebrun in their various works.",
+    "page_chars": 1498
+  },
+  {
+    "task_id": 56,
+    "idx": 15,
+    "base_custom_id": "base__t56__p15",
+    "force_custom_id": "force5__t56__p15",
+    "url": "https://www.researchgate.net/publication/4768081_Uniqueness_of_the_equilibrium_in_first-price_auctions",
+    "statement": "If the value cumulative distribution functions are strictly log-concave at the highest lower extremity of their supports, a simple geometric argument establishes the uniqueness of the equilibrium of the first-price auction in the asymmetric independent private values model.",
+    "page_chars": 1498
+  },
+  {
+    "task_id": 56,
+    "idx": 16,
+    "base_custom_id": "base__t56__p16",
+    "force_custom_id": "force5__t56__p16",
+    "url": "https://www.researchgate.net/publication/4768081_Uniqueness_of_the_equilibrium_in_first-price_auctions",
+    "statement": "In uniqueness results, many researchers closely follow the approach of Lebrun (2006).",
+    "page_chars": 1498
+  },
+  {
+    "task_id": 56,
+    "idx": 17,
+    "base_custom_id": "base__t56__p17",
+    "force_custom_id": "force5__t56__p17",
+    "url": "https://math.stackexchange.com/questions/1385728/system-of-differential-equations-asymmetric-first-price-auction",
+    "statement": "The boundary conditions typically used are at the top of the bid range: g₁(b̄) = g₂(b̄), where b̄ is the maximum bid.",
+    "page_chars": 313
+  },
+  {
+    "task_id": 56,
+    "idx": 18,
+    "base_custom_id": "base__t56__p18",
+    "force_custom_id": "force5__t56__p18",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0899825611000509",
+    "statement": "The standard method for computing equilibrium strategies in asymmetric first-price auctions has traditionally been the backward-shooting method. However, this method is inherently unstable, and this instability cannot be eliminated by changing the numerical methodology of the backward solver.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 56,
+    "idx": 19,
+    "base_custom_id": "base__t56__p19",
+    "force_custom_id": "force5__t56__p19",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0899825611000509",
+    "statement": "More recently, a novel boundary-value method has been developed for computing equilibrium strategies of asymmetric first-price auctions. This method has demonstrated robustness and stability for auctions with any number of players, and for players with mixed types of distributions, including distributions with more than one crossing.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 56,
+    "idx": 20,
+    "base_custom_id": "base__t56__p20",
+    "force_custom_id": "force5__t56__p20",
+    "url": "https://link.springer.com/article/10.1007/s10614-012-9333-z",
+    "statement": "In models of first-price auctions with ex-ante heterogeneous bidders, deriving explicit equilibrium bid functions is typically impossible, so numerical methods are often employed to find approximate solutions. Recent theoretical research has determined some properties these bid functions must satisfy when certain conditions are met.",
+    "page_chars": 347
+  },
+  {
+    "task_id": 56,
+    "idx": 21,
+    "base_custom_id": "base__t56__p21",
+    "force_custom_id": "force5__t56__p21",
+    "url": "https://link.springer.com/article/10.1007/s10614-012-9333-z",
+    "statement": "Plotting the relative expected pay-offs of bidders is a quick, informative way to decide whether the approximate solutions are consistent with theory.",
+    "page_chars": 347
+  },
+  {
+    "task_id": 56,
+    "idx": 22,
+    "base_custom_id": "base__t56__p22",
+    "force_custom_id": "force5__t56__p22",
+    "url": "https://ideas.repec.org/a/spr/joecth/v50y2012i2p269-302.html",
+    "statement": "Kaplan and Zamir developed \"Asymmetric first-price auctions with uniform distributions: analytic solutions to the general case,\" providing explicit solutions for uniform distributions.",
+    "page_chars": 24673
+  },
+  {
+    "task_id": 56,
+    "idx": 23,
+    "base_custom_id": "base__t56__p23",
+    "force_custom_id": "force5__t56__p23",
+    "url": "https://www.hindawi.com/journals/ddns/2021/5592402/",
+    "statement": "Studies on asymmetric auctions with risk-neutral bidders within the independent private value (IPV) model have been extensively studied by Lebrun, Maskin and Riley, Kirkegaard, and Kaplan and Zamir.",
+    "page_chars": 1476
+  },
+  {
+    "task_id": 56,
+    "idx": 24,
+    "base_custom_id": "base__t56__p24",
+    "force_custom_id": "force5__t56__p24",
+    "url": "https://www.hindawi.com/journals/ddns/2021/5592402/",
+    "statement": "Symmetric auctions with risk-averse preferences have also been studied in the literature.",
+    "page_chars": 1476
+  },
+  {
+    "task_id": 57,
+    "idx": 0,
+    "base_custom_id": "base__t57__p0",
+    "force_custom_id": "force5__t57__p0",
+    "url": "https://thefinancestory.com/big-4-invest-over-usd-4-bn-in-ai",
+    "statement": "The Big 4 accounting firms—Deloitte, KPMG, PwC, and EY—are making massive AI investments as they embrace cutting-edge technology to revolutionize the industry.",
+    "page_chars": 9199
+  },
+  {
+    "task_id": 57,
+    "idx": 1,
+    "base_custom_id": "base__t57__p1",
+    "force_custom_id": "force5__t57__p1",
+    "url": "https://thefinancestory.com/big-4-invest-over-usd-4-bn-in-ai",
+    "statement": "PwC has committed to a $1 billion investment in generative AI for its US operations over the next three years.",
+    "page_chars": 9199
+  },
+  {
+    "task_id": 57,
+    "idx": 2,
+    "base_custom_id": "base__t57__p2",
+    "force_custom_id": "force5__t57__p2",
+    "url": "https://thefinancestory.com/big-4-invest-over-usd-4-bn-in-ai",
+    "statement": "EY launched the artificial intelligence platform EY.ai following a US$1.4 billion investment as part of EY's larger $10 billion enterprise investment plan spanning three years, announced in 2021.",
+    "page_chars": 9199
+  },
+  {
+    "task_id": 57,
+    "idx": 3,
+    "base_custom_id": "base__t57__p3",
+    "force_custom_id": "force5__t57__p3",
+    "url": "https://thefinancestory.com/big-4-invest-over-usd-4-bn-in-ai",
+    "statement": "KPMG announced it would invest $2 billion over the next 5 years into AI initiatives through its new AI and digital innovation group, and CEO Paul Knopp expects to generate \"about $12 billion of additional revenue over the next several years.\"",
+    "page_chars": 9199
+  },
+  {
+    "task_id": 57,
+    "idx": 4,
+    "base_custom_id": "base__t57__p4",
+    "force_custom_id": "force5__t57__p4",
+    "url": "https://thefinancestory.com/big-4-invest-over-usd-4-bn-in-ai",
+    "statement": "Deloitte announced in April 2024 that it is investing $2 billion to accelerate industry advantage for its clients, and the Deloitte AI Institute serves as the firm's global center for everything related to Artificial Intelligence.",
+    "page_chars": 9199
+  },
+  {
+    "task_id": 57,
+    "idx": 5,
+    "base_custom_id": "base__t57__p5",
+    "force_custom_id": "force5__t57__p5",
+    "url": "https://www.forrester.com/blogs/technology-service-provider-acquisitions-a-strategic-shift-to-ai-and-industry-services-is-underway/",
+    "statement": "Accenture has maintained an aggressive acquisition strategy, accounting for almost half of the acquisitions tracked over the past two years.",
+    "page_chars": 6987
+  },
+  {
+    "task_id": 57,
+    "idx": 6,
+    "base_custom_id": "base__t57__p6",
+    "force_custom_id": "force5__t57__p6",
+    "url": "https://www.forrester.com/blogs/technology-service-provider-acquisitions-a-strategic-shift-to-ai-and-industry-services-is-underway/",
+    "statement": "Accenture added 66 firms to the 131 it acquired between 2019 and 2022, far outpacing other firms like Deloitte, which made only nine deals in the same period compared to its previous pace of 55 between 2019 and 2022.",
+    "page_chars": 6987
+  },
+  {
+    "task_id": 57,
+    "idx": 7,
+    "base_custom_id": "base__t57__p7",
+    "force_custom_id": "force5__t57__p7",
+    "url": "https://www.capgemini.com/news/press-releases/capgemini-announces-augmented-engineering-offerings-powered-by-gen-ai/",
+    "statement": "Capgemini announced in July 2023 an investment plan of €2 billion over 3 years to strengthen its leadership in AI, and the firm has already trained over 120,000 team members on generative AI tools through its Gen AI Campus.",
+    "page_chars": 59930
+  },
+  {
+    "task_id": 57,
+    "idx": 8,
+    "base_custom_id": "base__t57__p8",
+    "force_custom_id": "force5__t57__p8",
+    "url": "https://www.capgemini.com/news/press-releases/capgemini-announces-augmented-engineering-offerings-powered-by-gen-ai/",
+    "statement": "Capgemini has trained over 120,000 team members on generative AI tools through its Gen AI Campus as part of its investment plan.",
+    "page_chars": 59930
+  },
+  {
+    "task_id": 57,
+    "idx": 9,
+    "base_custom_id": "base__t57__p9",
+    "force_custom_id": "force5__t57__p9",
+    "url": "https://www.entrepreneur.com/business-news/meet-the-leaders-of-the-big-4-ey-deloitte-pwc-and-kpmg/485168",
+    "statement": "KPMG, under CEO Thomas, has launched a $5 billion digital strategy investment plan as part of its focus on overseeing the development and implementation of the firm's global strategy.",
+    "page_chars": 8560
+  },
+  {
+    "task_id": 57,
+    "idx": 10,
+    "base_custom_id": "base__t57__p10",
+    "force_custom_id": "force5__t57__p10",
+    "url": "https://www.marketingscoop.com/ai/ai-consulting/",
+    "statement": "The firms offering AI consulting services can be categorized as Technology Consultancies, Management Consultancies, Cloud Providers, and Big 4 firms.",
+    "page_chars": 14331
+  },
+  {
+    "task_id": 57,
+    "idx": 11,
+    "base_custom_id": "base__t57__p11",
+    "force_custom_id": "force5__t57__p11",
+    "url": "https://www.marketingscoop.com/ai/ai-consulting/",
+    "statement": "KPMG helped a bank develop an enterprise AI strategy including use case identification, data readiness, and implementation roadmap to support scaled adoption.",
+    "page_chars": 14331
+  },
+  {
+    "task_id": 57,
+    "idx": 12,
+    "base_custom_id": "base__t57__p12",
+    "force_custom_id": "force5__t57__p12",
+    "url": "https://www.marketingscoop.com/ai/ai-consulting/",
+    "statement": "EY built machine learning models to predict equipment failures for an energy company, reducing downtime by 20% and generating massive cost savings.",
+    "page_chars": 14331
+  },
+  {
+    "task_id": 57,
+    "idx": 13,
+    "base_custom_id": "base__t57__p13",
+    "force_custom_id": "force5__t57__p13",
+    "url": "https://www.marketingscoop.com/ai/ai-consulting/",
+    "statement": "Accenture applied AI to analyze customer sentiment and spending for a retailer to create targeted product recommendations, resulting in monthly revenue growth of 12% in 6 months.",
+    "page_chars": 14331
+  },
+  {
+    "task_id": 57,
+    "idx": 14,
+    "base_custom_id": "base__t57__p14",
+    "force_custom_id": "force5__t57__p14",
+    "url": "https://www.marketingscoop.com/ai/ai-consulting/",
+    "statement": "Deloitte developed a deep learning algorithm to review legal contracts and sharpen risk assessment for an insurance client.",
+    "page_chars": 14331
+  },
+  {
+    "task_id": 57,
+    "idx": 15,
+    "base_custom_id": "base__t57__p15",
+    "force_custom_id": "force5__t57__p15",
+    "url": "https://www.marketingscoop.com/ai/ai-consulting/",
+    "statement": "Capgemini implemented conversational AI chatbots for a software company to handle pre-sales inquiries, boosting satisfaction while cutting call volume by 50%.",
+    "page_chars": 14331
+  },
+  {
+    "task_id": 57,
+    "idx": 16,
+    "base_custom_id": "base__t57__p16",
+    "force_custom_id": "force5__t57__p16",
+    "url": "https://emerj.com/ai-in-the-accounting-big-four-comparing-deloitte-pwc-kpmg-and-ey/",
+    "statement": "Deloitte has established partnerships such as with IBM Watson to provide cognitive-technology-enhanced solutions for businesses.",
+    "page_chars": 25912
+  },
+  {
+    "task_id": 57,
+    "idx": 17,
+    "base_custom_id": "base__t57__p17",
+    "force_custom_id": "force5__t57__p17",
+    "url": "https://emerj.com/ai-in-the-accounting-big-four-comparing-deloitte-pwc-kpmg-and-ey/",
+    "statement": "The Deloitte partnership with IBM Watson aims to provide end users with cognitive-technology-enhanced solutions.",
+    "page_chars": 25912
+  },
+  {
+    "task_id": 57,
+    "idx": 18,
+    "base_custom_id": "base__t57__p18",
+    "force_custom_id": "force5__t57__p18",
+    "url": "https://emerj.com/ai-in-the-accounting-big-four-comparing-deloitte-pwc-kpmg-and-ey/",
+    "statement": "Deloitte has categorized AI technologies into three distinct areas: Product, Process, and Insight.",
+    "page_chars": 25912
+  },
+  {
+    "task_id": 57,
+    "idx": 19,
+    "base_custom_id": "base__t57__p19",
+    "force_custom_id": "force5__t57__p19",
+    "url": "https://www.preplounge.com/en/articles/difference-mbb-and-big-four",
+    "statement": "EY has become a major player in digital transformation, competing with firms like Accenture, Capgemini, and IBM.",
+    "page_chars": 29531
+  },
+  {
+    "task_id": 57,
+    "idx": 20,
+    "base_custom_id": "base__t57__p20",
+    "force_custom_id": "force5__t57__p20",
+    "url": "https://www.preplounge.com/en/articles/difference-mbb-and-big-four",
+    "statement": "The firm was recently named a global leader in digital business transformation and is deeply connected to the global start-up ecosystem, working closely with incubators and accelerators.",
+    "page_chars": 29531
+  },
+  {
+    "task_id": 57,
+    "idx": 21,
+    "base_custom_id": "base__t57__p21",
+    "force_custom_id": "force5__t57__p21",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "McKinsey research estimates that AI could add $4.4 trillion in productivity growth potential from corporate use cases.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 22,
+    "base_custom_id": "base__t57__p22",
+    "force_custom_id": "force5__t57__p22",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "McKinsey's Rewired framework includes six foundational elements to guide sustained digital transformation: road map, talent, operating model, technology, data, and scaling.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 23,
+    "base_custom_id": "base__t57__p23",
+    "force_custom_id": "force5__t57__p23",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "When companies implement this playbook successfully, they cultivate a culture of autonomy, leverage modern cloud practices, and assemble multidisciplinary agile teams.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 24,
+    "base_custom_id": "base__t57__p24",
+    "force_custom_id": "force5__t57__p24",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "Almost all companies are investing in AI, but just 1% believe they are at AI maturity, indicating significant room for growth and development in this space.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 25,
+    "base_custom_id": "base__t57__p25",
+    "force_custom_id": "force5__t57__p25",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "We are at a turning point where the initial AI excitement may be waning, but the technology is accelerating.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 26,
+    "base_custom_id": "base__t57__p26",
+    "force_custom_id": "force5__t57__p26",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "Bold and purposeful strategies are needed for future success.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 27,
+    "base_custom_id": "base__t57__p27",
+    "force_custom_id": "force5__t57__p27",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "One quarter of executives surveyed have defined a gen AI road map, while just over half have a draft that is being refined.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 28,
+    "base_custom_id": "base__t57__p28",
+    "force_custom_id": "force5__t57__p28",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+    "statement": "With technology changing rapidly, the key for leaders is to make clear choices about valuable opportunities to pursue first and how to collaborate with peers, teams, and partners to deliver value.",
+    "page_chars": 326
+  },
+  {
+    "task_id": 57,
+    "idx": 29,
+    "base_custom_id": "base__t57__p29",
+    "force_custom_id": "force5__t57__p29",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier",
+    "statement": "McKinsey research has found that about 75 percent of the value that generative AI use cases could deliver falls across four areas: Customer operations, marketing and sales, software engineering, and R&D.",
+    "page_chars": 311
+  },
+  {
+    "task_id": 57,
+    "idx": 30,
+    "base_custom_id": "base__t57__p30",
+    "force_custom_id": "force5__t57__p30",
+    "url": "https://www.capgemini.com/services/data-and-ai/get-the-data-powered-advantage/",
+    "statement": "Capgemini's data and AI strategy focuses on four key areas to help clients craft a comprehensive data strategy and establish a scalable data foundation: data and AI mobilization, data-powered innovation, AI and analytics scaling, and data and AI academy.",
+    "page_chars": 75294
+  },
+  {
+    "task_id": 57,
+    "idx": 31,
+    "base_custom_id": "base__t57__p31",
+    "force_custom_id": "force5__t57__p31",
+    "url": "https://www.capgemini.com/services/data-and-ai/get-the-data-powered-advantage/",
+    "statement": "Capgemini works with clients to develop methodology, framework, and environment to enable large-scale, production-grade intervention and deploy AI and Analytics at scale.",
+    "page_chars": 75294
+  },
+  {
+    "task_id": 57,
+    "idx": 32,
+    "base_custom_id": "base__t57__p32",
+    "force_custom_id": "force5__t57__p32",
+    "url": "https://www.capgemini.com/services/data-and-ai/get-the-data-powered-advantage/",
+    "statement": "Their service offering addresses every aspect of the AI agenda—from data foundation to selecting the right tools and technology platforms, to establishing operating models and ethical AI algorithms, to cultivating talent and partner pools.",
+    "page_chars": 75294
+  },
+  {
+    "task_id": 57,
+    "idx": 33,
+    "base_custom_id": "base__t57__p33",
+    "force_custom_id": "force5__t57__p33",
+    "url": "https://www.capgemini.com/services/data-and-ai/get-the-data-powered-advantage/",
+    "statement": "\"890 by Capgemini\" is a platform available on any cloud with a single interface that puts clients at the helm of their data.",
+    "page_chars": 75294
+  },
+  {
+    "task_id": 57,
+    "idx": 34,
+    "base_custom_id": "base__t57__p34",
+    "force_custom_id": "force5__t57__p34",
+    "url": "https://www.capgemini.com/services/data-and-ai/get-the-data-powered-advantage/",
+    "statement": "\"890 by Capgemini\" is designed to be trusted, robust, and curated to client needs.",
+    "page_chars": 75294
+  },
+  {
+    "task_id": 57,
+    "idx": 35,
+    "base_custom_id": "base__t57__p35",
+    "force_custom_id": "force5__t57__p35",
+    "url": "https://www2.deloitte.com/us/en/insights/focus/tech-trends.html",
+    "statement": "In Deloitte's 16th annual Tech Trends report, AI is identified as the common thread of nearly every trend, becoming part of the substructure of everything organizations do.",
+    "page_chars": 62082
+  },
+  {
+    "task_id": 57,
+    "idx": 36,
+    "base_custom_id": "base__t57__p36",
+    "force_custom_id": "force5__t57__p36",
+    "url": "https://www2.deloitte.com/us/en/insights/focus/tech-trends.html",
+    "statement": "The AI revolution will demand heavy energy and hardware resources, making enterprise infrastructure a strategic differentiator once again.",
+    "page_chars": 62082
+  },
+  {
+    "task_id": 57,
+    "idx": 37,
+    "base_custom_id": "base__t57__p37",
+    "force_custom_id": "force5__t57__p37",
+    "url": "https://www.capgemini.com/services/data-and-ai/generative-ai/",
+    "statement": "Capgemini helps clients deliver value and generate competitive advantage by leveraging trustworthy Gen AI at scale.",
+    "page_chars": 62500
+  },
+  {
+    "task_id": 57,
+    "idx": 38,
+    "base_custom_id": "base__t57__p38",
+    "force_custom_id": "force5__t57__p38",
+    "url": "https://www.capgemini.com/services/data-and-ai/generative-ai/",
+    "statement": "They support CXOs in setting their Gen AI strategy and identifying use cases aligned to business expectations and requirements, offering a portfolio of tailored Gen AI solutions.",
+    "page_chars": 62500
+  },
+  {
+    "task_id": 57,
+    "idx": 39,
+    "base_custom_id": "base__t57__p39",
+    "force_custom_id": "force5__t57__p39",
+    "url": "https://www.ibm.com/consulting/artificial-intelligence",
+    "statement": "IBM's AI consulting approach focuses on the right strategy, data, architecture, security, and governance aligned with business goals.",
+    "page_chars": 20681
+  },
+  {
+    "task_id": 57,
+    "idx": 40,
+    "base_custom_id": "base__t57__p40",
+    "force_custom_id": "force5__t57__p40",
+    "url": "https://www.ibm.com/consulting/artificial-intelligence",
+    "statement": "They design, build and scale cutting-edge AI and Agentic AI solutions that accelerate strategic imperatives, enable people to trust AI models, and meet clients at their current state regardless of their skills or technical footprint.",
+    "page_chars": 20681
+  },
+  {
+    "task_id": 57,
+    "idx": 41,
+    "base_custom_id": "base__t57__p41",
+    "force_custom_id": "force5__t57__p41",
+    "url": "https://newsroom.ibm.com/2024-01-17-IBM-Introduces-IBM-Consulting-Advantage,-an-AI-Services-Platform-and-Library-of-Assistants-to-Empower-Consultants",
+    "statement": "IBM introduced IBM Consulting Advantage, an AI Services Platform and Library of Assistants designed to empower consultants.",
+    "page_chars": 8949
+  },
+  {
+    "task_id": 57,
+    "idx": 42,
+    "base_custom_id": "base__t57__p42",
+    "force_custom_id": "force5__t57__p42",
+    "url": "https://newsroom.ibm.com/2024-01-17-IBM-Introduces-IBM-Consulting-Advantage,-an-AI-Services-Platform-and-Library-of-Assistants-to-Empower-Consultants",
+    "statement": "Early adopter teams using this platform saw productivity improvements of up to 50%.",
+    "page_chars": 8949
+  },
+  {
+    "task_id": 57,
+    "idx": 43,
+    "base_custom_id": "base__t57__p43",
+    "force_custom_id": "force5__t57__p43",
+    "url": "https://digitaldefynd.com/IQ/ibm-using-ai-case-study/",
+    "statement": "IBM partnered with Humana to implement an AI-driven automation solution leveraging IBM's advanced AI technologies to handle routine inquiries and provide quick, accurate responses to members.",
+    "page_chars": 45359
+  },
+  {
+    "task_id": 57,
+    "idx": 44,
+    "base_custom_id": "base__t57__p44",
+    "force_custom_id": "force5__t57__p44",
+    "url": "https://digitaldefynd.com/IQ/ibm-using-ai-case-study/",
+    "statement": "IBM Watson's natural language processing capabilities enabled the system to understand and address complex healthcare queries in real-time.",
+    "page_chars": 45359
+  },
+  {
+    "task_id": 57,
+    "idx": 45,
+    "base_custom_id": "base__t57__p45",
+    "force_custom_id": "force5__t57__p45",
+    "url": "https://digitaldefynd.com/IQ/ibm-using-ai-case-study/",
+    "statement": "The AI-driven system was integrated across Humana's customer support channels, including website, mobile app, and interactive voice response systems, allowing members to access information without needing to speak to a human agent.",
+    "page_chars": 45359
+  },
+  {
+    "task_id": 57,
+    "idx": 46,
+    "base_custom_id": "base__t57__p46",
+    "force_custom_id": "force5__t57__p46",
+    "url": "https://www.accenture.com/us-en/case-studies/data-ai/data-generative-ai-client-stories",
+    "statement": "Accenture is collaborating with Meiji Yasuda on a comprehensive corporate transformation initiative using artificial intelligence to reinvent how the company's workforce operates.",
+    "page_chars": 23081
+  },
+  {
+    "task_id": 57,
+    "idx": 47,
+    "base_custom_id": "base__t57__p47",
+    "force_custom_id": "force5__t57__p47",
+    "url": "https://www.accenture.com/us-en/case-studies/data-ai/data-generative-ai-client-stories",
+    "statement": "Accenture and Telstra announced a joint venture to accelerate Telstra's data and AI roadmap to further extend its network leadership, improve customer experience and increase operational efficiencies.",
+    "page_chars": 23081
+  },
+  {
+    "task_id": 57,
+    "idx": 48,
+    "base_custom_id": "base__t57__p48",
+    "force_custom_id": "force5__t57__p48",
+    "url": "https://www.accenture.com/us-en/case-studies/data-ai/data-generative-ai-client-stories",
+    "statement": "Accenture has expanded its strategic partnership with Unilever to simplify its digital core and apply generative AI to drive efficiencies and improved business agility.",
+    "page_chars": 23081
+  },
+  {
+    "task_id": 57,
+    "idx": 49,
+    "base_custom_id": "base__t57__p49",
+    "force_custom_id": "force5__t57__p49",
+    "url": "https://www.accenture.com/us-en/case-studies/data-ai/data-generative-ai-client-stories",
+    "statement": "S&P Global and Accenture have established a strategic collaboration to drive innovation and harness the full capabilities of generative AI across the financial services sector.",
+    "page_chars": 23081
+  },
+  {
+    "task_id": 57,
+    "idx": 50,
+    "base_custom_id": "base__t57__p50",
+    "force_custom_id": "force5__t57__p50",
+    "url": "https://www.accenture.com/us-en/case-studies/data-ai/data-generative-ai-client-stories",
+    "statement": "Accenture and Fortune transformed the iconic Fortune 500® list into an AI-driven platform called Fortune Analytics™, an intuitive, user-friendly, generative AI-powered platform that provides access to insights from the Fortune 500 ranking and other data sources.",
+    "page_chars": 23081
+  },
+  {
+    "task_id": 57,
+    "idx": 51,
+    "base_custom_id": "base__t57__p51",
+    "force_custom_id": "force5__t57__p51",
+    "url": "https://digitaldefynd.com/IQ/accenture-using-ai-case-study/",
+    "statement": "Accenture collaborated with a global automotive manufacturer to deploy generative AI solutions that enhanced decision-making in product development, supply chain management, and consumer engagement.",
+    "page_chars": 56186
+  },
+  {
+    "task_id": 57,
+    "idx": 52,
+    "base_custom_id": "base__t57__p52",
+    "force_custom_id": "force5__t57__p52",
+    "url": "https://digitaldefynd.com/IQ/accenture-using-ai-case-study/",
+    "statement": "The automotive manufacturer faced challenges including product development bottlenecks, supply chain inefficiencies impacted by fluctuating demand and material shortages, which Accenture's AI solutions helped address.",
+    "page_chars": 56186
+  },
+  {
+    "task_id": 57,
+    "idx": 53,
+    "base_custom_id": "base__t57__p53",
+    "force_custom_id": "force5__t57__p53",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "Leadership focus on AI requires special attention to standardization and risk management.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 54,
+    "base_custom_id": "base__t57__p54",
+    "force_custom_id": "force5__t57__p54",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "As groups roll out AI pilots, companies should focus on a single set of standardized capabilities and develop consistency regarding skills needed.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 55,
+    "base_custom_id": "base__t57__p55",
+    "force_custom_id": "force5__t57__p55",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "Leadership needs to standardize AI tools, models, processes, and approaches, determining whether to license capabilities, build them, or partner with providers based on internal skills availability.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 56,
+    "base_custom_id": "base__t57__p56",
+    "force_custom_id": "force5__t57__p56",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "HR leaders, working with CEOs and tech leadership, must transform how they find and nurture talent, focusing on strategic workforce planning and apprenticeship capabilities.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 57,
+    "base_custom_id": "base__t57__p57",
+    "force_custom_id": "force5__t57__p57",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "The talent transformation starts with HR leaders developing a strategic workforce plan built around skills rather than roles.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 58,
+    "base_custom_id": "base__t57__p58",
+    "force_custom_id": "force5__t57__p58",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "Identifying the need for specific roles isn't useful with AI tools taking over tasks, not roles.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 59,
+    "base_custom_id": "base__t57__p59",
+    "force_custom_id": "force5__t57__p59",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "Companies should treat skills as data rather than documents.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 60,
+    "base_custom_id": "base__t57__p60",
+    "force_custom_id": "force5__t57__p60",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "By adding skills with relevant tags to a database, companies can use AI and LLMs to determine relationships between skills for reskilling, prioritize which skills to develop, enable workforce planning to determine specific skill needs, and develop tailored learning programs.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 61,
+    "base_custom_id": "base__t57__p61",
+    "force_custom_id": "force5__t57__p61",
+    "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-gen-ai-skills-revolution-rethinking-your-talent-strategy",
+    "statement": "One life sciences company is working to use an AI skills inferencing tool to create a comprehensive skills view of their digital talent by scanning vacancies, role descriptions, HR data, LinkedIn profiles, and other internal platforms.",
+    "page_chars": 303
+  },
+  {
+    "task_id": 57,
+    "idx": 62,
+    "base_custom_id": "base__t57__p62",
+    "force_custom_id": "force5__t57__p62",
+    "url": "https://diginomica.com/capgemini-looks-intelligence-artificielle-boost-growth-2025-after-difficult-twelve-months",
+    "statement": "Generative AI accounted for five percent of Q4 client bookings at Capgemini and nearly four percent of the full year, with the firm delivering hundreds of projects from proof-of-concept to larger programs deploying use cases at scale.",
+    "page_chars": 7948
+  },
+  {
+    "task_id": 57,
+    "idx": 63,
+    "base_custom_id": "base__t57__p63",
+    "force_custom_id": "force5__t57__p63",
+    "url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/business-trends-2025",
+    "statement": "According to IBM research conducted in partnership with Oxford Economics, which surveyed 400 global leaders across 17 industries in late 2024, leaders are still struggling to transform business operations with their AI investments—but they believe they're on the cusp of a major breakthrough in how AI will reshape their organizations.",
+    "page_chars": 22137
+  },
+  {
+    "task_id": 58,
+    "idx": 0,
+    "base_custom_id": "base__t58__p0",
+    "force_custom_id": "force5__t58__p0",
+    "url": "https://www.nature.com/articles/ncomms2148",
+    "statement": "However, recent research demonstrates that horizontal gene transfer is a dynamic process that has occurred frequently throughout evolution, particularly in the early evolution of land plants.",
+    "page_chars": 347
+  },
+  {
+    "task_id": 58,
+    "idx": 1,
+    "base_custom_id": "base__t58__p1",
+    "force_custom_id": "force5__t58__p1",
+    "url": "https://www.nature.com/articles/ncomms2148",
+    "statement": "While extensively documented in prokaryotes, where it plays a fundamental role in evolution and adaptation, HGT in eukaryotes - particularly in plants and animals - has historically been considered rare and of limited evolutionary significance.",
+    "page_chars": 347
+  },
+  {
+    "task_id": 58,
+    "idx": 2,
+    "base_custom_id": "base__t58__p2",
+    "force_custom_id": "force5__t58__p2",
+    "url": "https://www.nature.com/articles/ncomms2148",
+    "statement": "Horizontal gene transfer has played a dynamic role in the early evolution of land plants.",
+    "page_chars": 347
+  },
+  {
+    "task_id": 58,
+    "idx": 3,
+    "base_custom_id": "base__t58__p3",
+    "force_custom_id": "force5__t58__p3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8401529/",
+    "statement": "Recent studies indicate that plant mitochondrial genomes are unusually active in HGT relative to all other organellar and nuclear genomes of multicellular eukaryotes, and recent work has uncovered a case of massive HGT in Amborella trichopoda involving acquisition of at least a few dozen and probably hundreds of foreign mitochondrial genes from multiple donors, primarily eudicots and mosses.",
+    "page_chars": 104548
+  },
+  {
+    "task_id": 58,
+    "idx": 4,
+    "base_custom_id": "base__t58__p4",
+    "force_custom_id": "force5__t58__p4",
+    "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.16022",
+    "statement": "Importantly, the transfer of functional nuclear genes with adaptive significance has been reported in numerous taxa.",
+    "page_chars": 1536
+  },
+  {
+    "task_id": 58,
+    "idx": 5,
+    "base_custom_id": "base__t58__p5",
+    "force_custom_id": "force5__t58__p5",
+    "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.16022",
+    "statement": "HGT could have a disproportionately large effect on species' evolutionary trajectory, and multiple HGT genes have been identified that appear to confer a significant selective advantage in diverse taxonomic groups.",
+    "page_chars": 1536
+  },
+  {
+    "task_id": 58,
+    "idx": 6,
+    "base_custom_id": "base__t58__p6",
+    "force_custom_id": "force5__t58__p6",
+    "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.16022",
+    "statement": "Despite the difficulties in accurate detection, HGT could, in theory, have a disproportionately large effect on species' evolutionary trajectory.",
+    "page_chars": 1536
+  },
+  {
+    "task_id": 58,
+    "idx": 7,
+    "base_custom_id": "base__t58__p7",
+    "force_custom_id": "force5__t58__p7",
+    "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.02015/full",
+    "statement": "Most examples to date include gene transfers from bacterial donors to recipient organisms including fungi, plants, and animals.",
+    "page_chars": 52263
+  },
+  {
+    "task_id": 58,
+    "idx": 8,
+    "base_custom_id": "base__t58__p8",
+    "force_custom_id": "force5__t58__p8",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1674205222000491",
+    "statement": "Evidence suggests that the frequency of HGT events declined rapidly in seed plants after two major episodes of HGT in land plant evolution, corresponding to the early evolution of streptophytes and the origin of land plants.",
+    "page_chars": 1315
+  },
+  {
+    "task_id": 58,
+    "idx": 9,
+    "base_custom_id": "base__t58__p9",
+    "force_custom_id": "force5__t58__p9",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1674205222000491",
+    "statement": "Relatively recent HGT events occurred in charophytes and all major land plant groups, but their frequency declined rapidly in seed plants.",
+    "page_chars": 1315
+  },
+  {
+    "task_id": 58,
+    "idx": 10,
+    "base_custom_id": "base__t58__p10",
+    "force_custom_id": "force5__t58__p10",
+    "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer",
+    "statement": "A study examining the genomes of 40 animals (including 10 primates, four Caenorhabditis worms, and 12 Drosophila insects) found that they contained genes which the researchers concluded had been transferred from bacteria and fungi by horizontal gene transfer.",
+    "page_chars": 247296
+  },
+  {
+    "task_id": 58,
+    "idx": 11,
+    "base_custom_id": "base__t58__p11",
+    "force_custom_id": "force5__t58__p11",
+    "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer",
+    "statement": "Grafting of one plant to another can transfer chloroplasts, mitochondrial DNA, and even the entire cell nucleus containing the genome to potentially make a new species.",
+    "page_chars": 247296
+  },
+  {
+    "task_id": 58,
+    "idx": 12,
+    "base_custom_id": "base__t58__p12",
+    "force_custom_id": "force5__t58__p12",
+    "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer",
+    "statement": "The adzuki bean beetle has acquired genetic material from its (non-beneficial) endosymbiont Wolbachia, and the psyllid Pachypsylla venusta has acquired genes from its current endosymbiont Carsonella, and from many of its historical endosymbionts as well.",
+    "page_chars": 247296
+  },
+  {
+    "task_id": 58,
+    "idx": 13,
+    "base_custom_id": "base__t58__p13",
+    "force_custom_id": "force5__t58__p13",
+    "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer",
+    "statement": "Many proposed vectors include arthropods, viruses, freshwater snails, endosymbiotic bacteria, and intracellular parasitic bacteria.",
+    "page_chars": 247296
+  },
+  {
+    "task_id": 58,
+    "idx": 14,
+    "base_custom_id": "base__t58__p14",
+    "force_custom_id": "force5__t58__p14",
+    "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer",
+    "statement": "Horizontal gene transfer is recognized as a pervasive evolutionary process that distributes genes between divergent prokaryotic lineages and can also involve eukaryotes.",
+    "page_chars": 247296
+  },
+  {
+    "task_id": 58,
+    "idx": 15,
+    "base_custom_id": "base__t58__p15",
+    "force_custom_id": "force5__t58__p15",
+    "url": "https://academic.oup.com/jxb/article/58/1/1/515544",
+    "statement": "DNA transfer facilitated by direct plant-to-plant contact through parasitism has emerged as a common mechanism of HGT; several of the reported HGT events involve parasitic plants as donors or as recipients.",
+    "page_chars": 1478
+  },
+  {
+    "task_id": 58,
+    "idx": 16,
+    "base_custom_id": "base__t58__p16",
+    "force_custom_id": "force5__t58__p16",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8401529/",
+    "statement": "The majority of plant HGTs concern species that live in biological promiscuity.",
+    "page_chars": 105012
+  },
+  {
+    "task_id": 58,
+    "idx": 17,
+    "base_custom_id": "base__t58__p17",
+    "force_custom_id": "force5__t58__p17",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3068243/",
+    "statement": "Even today, many of the described instances of bacteria to animal transfer occur as part of intimate relationships like those of endosymbionts and their invertebrate hosts, particularly insects and nematodes, while numerous transfers are also found in asexual animals.",
+    "page_chars": 82829
+  },
+  {
+    "task_id": 58,
+    "idx": 18,
+    "base_custom_id": "base__t58__p18",
+    "force_custom_id": "force5__t58__p18",
+    "url": "https://academic.oup.com/ismecommun/article/4/1/ycae073/7671050",
+    "statement": "One mechanism that may establish a stable interface between plants and their microbiota is cross-kingdom horizontal gene transfer (HGT) from the host to the microbe or vice versa.",
+    "page_chars": 1504
+  },
+  {
+    "task_id": 58,
+    "idx": 19,
+    "base_custom_id": "base__t58__p19",
+    "force_custom_id": "force5__t58__p19",
+    "url": "https://academic.oup.com/ismecommun/article/4/1/ycae073/7671050",
+    "statement": "However, data indicate that shared ecology of a host and its microbiome is not a critical indicator for cross-kingdom HGT, at least in the case of A. thaliana serving as a host.",
+    "page_chars": 1504
+  },
+  {
+    "task_id": 58,
+    "idx": 20,
+    "base_custom_id": "base__t58__p20",
+    "force_custom_id": "force5__t58__p20",
+    "url": "https://microbenotes.com/horizontal-gene-transfer-prokaryotes-eukaryotes/",
+    "statement": "Horizontal Gene Transfer (HGT) is well-known in bacteria but was considered unlikely in complex eukaryotic organisms.",
+    "page_chars": 15469
+  },
+  {
+    "task_id": 58,
+    "idx": 21,
+    "base_custom_id": "base__t58__p21",
+    "force_custom_id": "force5__t58__p21",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1471492213000731",
+    "statement": "A successful HGT event requires certain conditions, and one recent study identified the presence of bacterial, fungal, and plant genes in bdelloid rotifer genomes.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 58,
+    "idx": 22,
+    "base_custom_id": "base__t58__p22",
+    "force_custom_id": "force5__t58__p22",
+    "url": "https://www.tandfonline.com/doi/full/10.4161/psb.24130",
+    "statement": "Genome analyses of the moss Physcomitrella patens identified 57 families of nuclear genes that were acquired from prokaryotes, fungi or viruses.",
+    "page_chars": 1498
+  },
+  {
+    "task_id": 58,
+    "idx": 23,
+    "base_custom_id": "base__t58__p23",
+    "force_custom_id": "force5__t58__p23",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5705623/",
+    "statement": "The production of storage roots and the ability to easily propagate via rooted vine cuttings are major traits associated with the domestication of the sweet potato, and some IbT-DNA genes have the potential to change plant physiology.",
+    "page_chars": 49553
+  },
+  {
+    "task_id": 58,
+    "idx": 24,
+    "base_custom_id": "base__t58__p24",
+    "force_custom_id": "force5__t58__p24",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2214574523000329",
+    "statement": "A thorough examination of high-quality insect genomes has revealed more than the expected number of genes from different donors, including bacteria, fungi, viruses, and plants.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 58,
+    "idx": 25,
+    "base_custom_id": "base__t58__p25",
+    "force_custom_id": "force5__t58__p25",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2214574523000329",
+    "statement": "B. tabaci, a cryptic species complex comprising 44 morphologically indistinguishable but genetically distinct species, includes the two most destructive global invasive species, MEAM1 and MED.",
+    "page_chars": 1323
+  },
+  {
+    "task_id": 58,
+    "idx": 26,
+    "base_custom_id": "base__t58__p26",
+    "force_custom_id": "force5__t58__p26",
+    "url": "https://www.frontiersin.org/articles/10.3389/fcell.2020.00229/full",
+    "statement": "Numerous studies demonstrate that the evolution of asexual reproduction in bdelloid rotifers has undergone HGT over the years in order to adapt to microenvironmental changes.",
+    "page_chars": 43740
+  },
+  {
+    "task_id": 58,
+    "idx": 27,
+    "base_custom_id": "base__t58__p27",
+    "force_custom_id": "force5__t58__p27",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpls.2017.02015/full",
+    "statement": "A particularly interesting example of HGT is the transfer of fungal genes to the pea aphid (Acyrthosiphon pisum), and phylogenetic analysis indicated that these genes had been obtained from fungi.",
+    "page_chars": 52263
+  },
+  {
+    "task_id": 58,
+    "idx": 28,
+    "base_custom_id": "base__t58__p28",
+    "force_custom_id": "force5__t58__p28",
+    "url": "https://biologydirect.biomedcentral.com/articles/10.1186/1745-6150-6-1",
+    "statement": "Horizontal Gene Transfer (HGT) is beneficial to a cell if the acquired gene confers a useful function, but is detrimental if the gene has no function, if it is incompatible with existing genes, or if it is a selfishly replicating mobile element.",
+    "page_chars": 347
+  },
+  {
+    "task_id": 58,
+    "idx": 29,
+    "base_custom_id": "base__t58__p29",
+    "force_custom_id": "force5__t58__p29",
+    "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1338026/full",
+    "statement": "Integrons are common among plant microbiomes, and often encode putative bacterial-plant interaction traits.",
+    "page_chars": 99192
+  },
+  {
+    "task_id": 58,
+    "idx": 30,
+    "base_custom_id": "base__t58__p30",
+    "force_custom_id": "force5__t58__p30",
+    "url": "https://royalsocietypublishing.org/doi/10.1098/rspb.2013.2450",
+    "statement": "A 2023 study published in Science reported de novo phytosterol synthesis in animals, challenging previous assumptions about the metabolic capabilities of animals and potentially representing an important case of HGT-enabled adaptation.",
+    "page_chars": 325
+  }
+]

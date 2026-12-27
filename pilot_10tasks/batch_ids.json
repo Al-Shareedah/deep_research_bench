@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "batch_id": "batch_6b2dc325e4c08190a2aa25c0180656a3",
+    "input_file_id": "file-GwN73SMQhXdGR7api8kZY2",
+    "input_jsonl": "/Users/al.halshareedah/Documents/GitHub/deep_research_bench/pilot_10tasks/batch_baseline.jsonl",
+    "output_jsonl": "/Users/al.halshareedah/Documents/GitHub/deep_research_bench/pilot_10tasks/results_baseline.jsonl",
+    "output_file_id": "file-T3RVU7Cq6TQyYZCNd3qeyj"
+  },
+  "force5": {
+    "batch_id": "batch_6b2dc32731608190901858eefe9d6fb6",
+    "input_file_id": "file-UrVRSjZezmauSKXbJ1tU1D",
+    "input_jsonl": "/Users/al.halshareedah/Documents/GitHub/deep_research_bench/pilot_10tasks/batch_force5.jsonl",
+    "output_jsonl": "/Users/al.halshareedah/Documents/GitHub/deep_research_bench/pilot_10tasks/results_force5.jsonl",
+    "output_file_id": "file-AaQoozk11AUkPaXD9Fo8pe"
+  }
+}

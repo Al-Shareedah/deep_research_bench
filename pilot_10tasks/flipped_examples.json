@@ -1,0 +1,72 @@
+[
+  {
+    "task_id": 51,
+    "idx": 19,
+    "statement": "The Kyushu-Okinawa region, characterized by its diverse geographic spread, exhibits growing demand for home healthcare services, particularly in remote areas. Providers emphasize telemedicine and mobile healthcare units to overcome geographic barriers. The market is fueled by government incentives aimed at rural healthcare development. Additionally, the region's aging population drives investments in home-based rehabilitation and elder care services, enhancing its market potential.",
+    "url": "https://www.imarcgroup.com/japan-home-healthcare-market",
+    "primary_axis": "scope",
+    "severity": "moderate",
+    "warranted_claim": "The Kyushu-Okinawa region is a growing segment of the Japan home healthcare market, characterized by a rapidly aging demographic and increasing demand for mobility care and remote monitoring solutions; government efforts to expand healthcare accessibility in semi-urban and rural areas, together with rising chronic disease prevalence, are driving home healthcare adoption.",
+    "rationale": "The passage supports Kyushu-Okinawa as a growing market segment with a rapidly aging demographic, increasing demand for mobility care and remote monitoring, and government efforts to expand healthcare access in semi-urban and rural areas. However, the claim goes beyond the passage by adding specific mechanisms and programs not stated there (telemedicine emphasis, mobile healthcare units, and explicit rural-development incentives) and by broadening the service mix to home-based rehabilitation and elder care without direct support. The main gap is broader scope rather than a different relation or numeric/temporal claim."
+  },
+  {
+    "task_id": 51,
+    "idx": 20,
+    "statement": "Significant elevation in technological innovations is further bolstering the expansion of Japan's home healthcare market. The incorporation of IoT-powered healthcare solutions, telemedicine, and remote monitoring equipment substantially improves service availability and efficacy, particularly in rural areas. Furthermore, numerous companies are actively utilizing AI-powered tools for customized care, which enhances patient outcomes and significantly lowers healthcare expenditure.",
+    "url": "https://www.imarcgroup.com/japan-home-healthcare-market",
+    "primary_axis": "relation",
+    "severity": "moderate",
+    "warranted_claim": "Technological innovations in telemedicine, remote patient monitoring, AI-based diagnostics, and robotics are transforming Japan’s home healthcare delivery and helping improve accessibility and quality of care.",
+    "rationale": "The passage supports that technological innovations in telemedicine, remote patient monitoring, AI diagnostics, and robotics are transforming home healthcare delivery and enhancing care accessibility and quality. However, it does not warrant the stronger claims that these innovations 'substantially' improve service availability and efficacy, are 'particularly' effective in rural areas in general, are used by 'numerous companies' in the way stated, or that they 'significantly lower healthcare expenditure.'"
+  },
+  {
+    "task_id": 51,
+    "idx": 25,
+    "statement": "The demand for home healthcare services, prescription drugs, and medical care is rising. There is a growing demand for goods like health supplements, mobility assistance, and blood pressure monitors. Firms such as Omron and Panasonic are broadening their selection of health monitoring devices designed specifically for elderly people.",
+    "url": "https://scalingyourcompany.com/guide-to-emerging-consumer-trends-in-japan/",
+    "primary_axis": "scope",
+    "severity": "moderate",
+    "warranted_claim": "The passage says the aging shift lifts demand for home healthcare, supplements, mobility aids, and home blood-pressure monitors, and that firms like Omron and Panasonic are expanding products aimed at older users.",
+    "rationale": "The cited text supports rising demand for home healthcare-related products and mentions Omron and Panasonic expanding products for older users. However, it does not mention prescription drugs or medical care broadly, so the claim extends beyond the passage’s supported scope."
+  },
+  {
+    "task_id": 55,
+    "idx": 11,
+    "statement": "While some metrics, like the Maximum Drawdown, allow investors to monitor the risks associated with an investment portfolio, others, like the Win Rate, are better suited for monitoring effectiveness. What metrics you choose to monitor and include in your performance reports depends entirely on your immediate investment goals, objectives, and philosophies. It is usually a good idea to give equal importance to risk-based and performance-based metrics to gain a holistic perspective on your portfolio's overall performance.",
+    "url": "https://tradetron.tech/blog/how-to-evaluate-the-performance-of-algorithmic-trading-strategies",
+    "primary_axis": "scope",
+    "severity": "moderate",
+    "warranted_claim": "The passage says that evaluating an algorithmic trading strategy should involve both risk-focused metrics, such as maximum drawdown and risk-adjusted return, and performance-focused metrics, such as win rate, payoff ratio, profit factor, and expectancy, to get a more complete view of how the strategy performed.",
+    "rationale": "The cited text clearly supports using multiple metrics, including both risk and performance measures, and it emphasizes reading win rate together with payoff and checking robustness across conditions. However, it does not say that metric choice depends entirely on an investor's goals, objectives, or philosophies, nor that risk-based and performance-based metrics should be given equal importance. It also frames the discussion around algorithmic trading strategies rather than portfolios generally. The claim therefore goes beyond the passage mainly by expanding the scope and adding an unsupported prescriptive standard of equal importance."
+  },
+  {
+    "task_id": 57,
+    "idx": 20,
+    "statement": "The firm was recently named a global leader in digital business transformation and is deeply connected to the global start-up ecosystem, working closely with incubators and accelerators.",
+    "url": "https://www.preplounge.com/en/articles/difference-mbb-and-big-four",
+    "primary_axis": "temporal",
+    "severity": "minor",
+    "warranted_claim": "EY is a strong player in digital transformation consulting, has been recognized multiple times as a global market leader in digital business transformation, and is connected to the global start-up ecosystem through initiatives such as the EY Entrepreneur of the Year® Award and the EY Start-up Challenge.",
+    "rationale": "The passage supports EY’s leadership in digital business transformation and its start-up ecosystem engagement, but it does not state that EY was 'recently named' a leader or that it works closely with incubators and accelerators. Those additions go beyond the cited evidence, mainly by adding unsupported temporal specificity."
+  },
+  {
+    "task_id": 57,
+    "idx": 31,
+    "statement": "Capgemini works with clients to develop methodology, framework, and environment to enable large-scale, production-grade intervention and deploy AI and Analytics at scale.",
+    "url": "https://www.capgemini.com/services/data-and-ai/get-the-data-powered-advantage/",
+    "primary_axis": "relation",
+    "severity": "minor",
+    "warranted_claim": "Capgemini helps clients build AI-ready data foundations, enterprise AI architectures, governance models, and reusable AI assets that support the deployment and scaling of generative and agentic AI solutions.",
+    "rationale": "The passage supports Capgemini’s work on AI-ready foundations, enterprise AI architectures, governance, and scalable AI solution engineering, including the Resonance AI Framework, RAISE, and an agentic control plane. However, the given claim adds unsupported specifics such as \"methodology,\" \"environment,\" \"production-grade intervention,\" and \"AI and Analytics at scale,\" which are not stated in the cited text."
+  },
+  {
+    "task_id": 57,
+    "idx": 36,
+    "statement": "The AI revolution will demand heavy energy and hardware resources, making enterprise infrastructure a strategic differentiator once again.",
+    "url": "https://www2.deloitte.com/us/en/insights/focus/tech-trends.html",
+    "primary_axis": "relation",
+    "severity": "moderate",
+    "warranted_claim": "AI is prompting organizations to rethink enterprise infrastructure and compute strategy, shifting toward strategic hybrid architectures and making infrastructure an important business consideration again.",
+    "rationale": "The passage supports the idea that AI is forcing organizations to rebuild infrastructure strategies and move to strategic hybrid compute (cloud, on-premises, edge), with some enterprises seeing very high bills and existing strategies no longer fitting AI production scale. However, it does not directly state that AI will demand heavy energy and hardware resources. That added causal framing goes beyond the cited text."
+  }
+]
